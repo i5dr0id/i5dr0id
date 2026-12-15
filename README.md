@@ -11,7 +11,7 @@ Software engineer. Ten years of building web applications and the services behin
 
 Most of my client work is private, so these are write-ups rather than code.
 
-- **CrochetKids NG and Crochet Shop NG, 2026.** My own handmade-crochet brands: two sites on Cloudflare Workers with an owner dashboard, a design-your-own customiser that draws each piece as you choose, and WhatsApp, email and Paystack checkout. [Read the case study](https://i5dr0id.github.io/work/crochet) · [crochetkids.ng](https://crochetkids.ng) · [crochetshop.ng](https://crochetshop.ng)
+- **CrochetKids NG and Crochet Shop NG, 2026.** Two handmade-crochet brands: two sites on Cloudflare Workers with an owner dashboard, a design-your-own customiser that draws each piece as you choose, and WhatsApp, email and Paystack checkout. [Read the case study](https://i5dr0id.github.io/work/crochet) · [crochetkids.ng](https://crochetkids.ng) · [crochetshop.ng](https://crochetshop.ng)
 - **Brails, 2026.** Rewrote a stablecoin payment service from NestJS to Go and rebuilt two Angular portals in React 19, on a live cross-border payments product. [Read the case study](https://i5dr0id.github.io/work/brails)
 - **Spendive, 2025.** Moved the customer app, vendor portal and admin dashboard onto TypeScript, Vue 3 and Nuxt 4, and set up deployments. [Read the case study](https://i5dr0id.github.io/work/spendive)
 - **CUT&JOIN Studios, 2025 to 2026.** A post-production studio's site, merch store and free drone footage library. Next.js, Sanity, Paystack, Cloudflare R2. [Read the case study](https://i5dr0id.github.io/work/cutnjoin) · [Live](https://cutnjoin.vercel.app)
